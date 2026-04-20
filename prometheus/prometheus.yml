@@ -1,0 +1,4 @@
+scrape_configs:
+  - job_name: 'finops_app'
+    static_configs:
+      - targets: ['172.31.13.254:8001']
